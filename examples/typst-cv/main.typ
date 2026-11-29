@@ -132,7 +132,7 @@
     clip: true,
     stroke: 1.5pt + accent,
     image(
-      "img/propic.svg",
+      "img/propic/dummy.svg",
       width: 100%,
       height: 100%,
       fit: "cover",
