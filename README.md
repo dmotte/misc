@@ -1,6 +1,6 @@
 # misc
 
-Things that do not need a separate repo.
+Things that do not need a dedicated repo.
 
 ## License
 
