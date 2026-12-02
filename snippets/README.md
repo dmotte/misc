@@ -751,6 +751,23 @@ function shuffle(arr) {
 }
 ```
 
+```javascript
+// Inspired by https://stackoverflow.com/questions/521295/seeding-the-random-number-generator-in-javascript/47593316#47593316
+
+/** Mulberry32 seeded PRNG */
+function mulberry32(seed) {
+  return function () {
+    let t = (seed += 0x6d2b79f5);
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+const getRand = mulberry32(Math.floor(Date.now() / 86_400_000));
+for (let i = 0; i < 10; i++) console.log(getRand());
+```
+
 ## Rust
 
 ```rust
