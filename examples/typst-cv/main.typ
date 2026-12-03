@@ -111,7 +111,7 @@
         [#ilicon-accent("mdi:calendar-month") ~ *Date of Birth*:
           #fmt-ymd(1970, 1, 1)],
         [#ilicon-accent("mdi:account") ~ *Gender*: Male],
-        [#ilicon-accent("mdi:home") ~ *Address*: _City, Country_],
+        [#ilicon-accent("mdi:home") ~ *Address*: City, Country],
         [#ilicon-accent("mdi:phone") ~ *Phone*: #link(
             "tel:+15550100100",
           )[+1 555 010 0100]],
