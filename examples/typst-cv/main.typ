@@ -93,6 +93,37 @@
 
 ////////////////////////////////////////////////////////////////////////////////
 
+#let privacy-mode = false
+
+#let personal-details = ()
+
+#{
+  personal-details += (
+    [#ilicon-accent("mdi:card-account-details") ~ *Nationality*: American],
+    [#ilicon-accent("mdi:calendar-month") ~ *Date of Birth*:
+      #fmt-ymd(1970, 1, 1)],
+    [#ilicon-accent("mdi:account") ~ *Gender*: Male],
+  )
+
+  if not privacy-mode {
+    personal-details += (
+      [#ilicon-accent("mdi:home") ~ *Address*: City, Country],
+      [#ilicon-accent("mdi:phone") ~ *Phone*: #link(
+          "tel:+15550100100",
+        )[+1 555 010 0100]],
+      [#ilicon-accent("mdi:email") ~ *E-mail*: #link(
+          "mailto:john.doe@example.com",
+        )[john.doe\@example.com]],
+    )
+  }
+
+  personal-details += (
+    [#ilicon-accent("mdi:earth") ~ *Website*: #link-clean(
+        "https://example.com/",
+      )],
+  )
+}
+
 #grid(
   columns: (1fr, auto),
   column-gutter: 1.5em,
@@ -107,20 +138,7 @@
       #stack(
         dir: ttb,
         spacing: 1.2em,
-        [#ilicon-accent("mdi:card-account-details") ~ *Nationality*: American],
-        [#ilicon-accent("mdi:calendar-month") ~ *Date of Birth*:
-          #fmt-ymd(1970, 1, 1)],
-        [#ilicon-accent("mdi:account") ~ *Gender*: Male],
-        [#ilicon-accent("mdi:home") ~ *Address*: City, Country],
-        [#ilicon-accent("mdi:phone") ~ *Phone*: #link(
-            "tel:+15550100100",
-          )[+1 555 010 0100]],
-        [#ilicon-accent("mdi:email") ~ *E-mail*: #link(
-            "mailto:john.doe@example.com",
-          )[john.doe\@example.com]],
-        [#ilicon-accent("mdi:earth") ~ *Website*: #link-clean(
-            "https://example.com/",
-          )],
+        ..personal-details,
       )
     ]
   ],
