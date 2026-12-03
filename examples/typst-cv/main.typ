@@ -10,7 +10,11 @@
 
 ////////////////////////////////////////////////////////////////////////////////
 
-#set page(numbering: "1 / 1", number-align: right)
+#set page(footer: context align(right)[
+  #set text(size: 0.9em)
+  // To increase ATS compliance
+  Page #counter(page).display("1 of 1", both: true)
+])
 
 #set text(
   font: "Liberation Sans",
