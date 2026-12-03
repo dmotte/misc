@@ -100,7 +100,6 @@
 #let privacy-mode = false
 
 #let personal-details = ()
-
 #{
   personal-details += (
     [#ilicon-accent("mdi:card-account-details") ~ *Nationality*: American],
