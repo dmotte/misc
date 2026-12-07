@@ -171,6 +171,7 @@ Some pieces of code I find useful for some reason.
   - `cat mmcblk2.img.gz.part* | gunzip -c | sudo dd of=/dev/mmcblk2 status=progress`
 - `hdparm -I /dev/sdb` (check that it says `not frozen`), `hdparm --user-master u --security-set-pass p /dev/sdb`, `hdparm --user-master u --security-erase p /dev/sdb`, `hdparm --user-master u --security-erase-enhanced p /dev/sdb`, `blkdiscard /dev/sdb`, `hdparm -I /dev/sdb | grep -A10 Security:` (check that it says `not enabled`, otherwise you still have user/pass set)
 - `sudo parted /dev/sdb -s 'mklabel gpt mkpart "" 0% 100%'`, `sudo mkfs.ext4 /dev/sdb1 -L mylabel`
+- `geteltorito -o boot.img source.iso`
 - `fallocate -vl1G myimage.img`
 - `dd if=/dev/random of=myimage.img bs=1M count=1024 status=progress`
 - `sudo shred -vn1 /dev/mmcblk0`
