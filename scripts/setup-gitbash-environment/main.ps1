@@ -42,19 +42,19 @@ else
     echo HISTCONTROL=ignoreboth >> ~/.bashrc
 fi
 
-readonly file=/mingw64/share/git/completion/git-prompt.sh
+readonly file=/ucrt64/share/git/completion/git-prompt.sh
 if [ -f "$file" ]; then
     echo "Moving $file to $file.old"
     mv -T "$file" "$file.old"
 else
-    echo "Skipping renaming $file as $file.old already exists"
+    echo "Skipping renaming $file as it doesn't exist"
 fi
 
 echo 'Downloading .minttyrc'
 curl -fsSLo ~/.minttyrc https://raw.githubusercontent.com/dmotte/misc/main/scripts/setup-gitbash-environment/.minttyrc
 
 echo 'Setting Git options'
-/mingw64/bin/git config --global core.autocrlf input
+/ucrt64/bin/git config --global core.autocrlf input
 
 # Please ignore this line; the last line of the embedded Bash script must be a comment to avoid https://stackoverflow.com/a/36218934
 '@ | & "$env:ProgramFiles\Git\usr\bin\bash.exe" --login -s
