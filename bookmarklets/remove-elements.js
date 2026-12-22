@@ -15,10 +15,13 @@ function handleBookmarkletError(error) {
 try {
   const rules = {
     "stackoverflow.com": ["div#hot-network-questions"],
+    "suno.com": [
+      "suno.com##section.flex.flex-col.gap-3 div.grid.\\@3xl\\/song-page\\:grid-cols-2.\\@5xl\\/song-page\\:grid-cols-3",
+    ],
     "youtube.com": [
-      "div.style-scope.ytd-watch-next-secondary-results-renderer",
-      "div.html5-endscreen.ytp-player-content.videowall-endscreen",
       "a.ytp-suggestion-set",
+      "div.html5-endscreen.ytp-player-content.videowall-endscreen",
+      "div.style-scope.ytd-watch-next-secondary-results-renderer",
     ],
   };
 
