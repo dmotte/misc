@@ -16,7 +16,7 @@ try {
   const rules = {
     "stackoverflow.com": ["div#hot-network-questions"],
     "suno.com": [
-      "suno.com##section.flex.flex-col.gap-3 div.grid.\\@3xl\\/song-page\\:grid-cols-2.\\@5xl\\/song-page\\:grid-cols-3",
+      "section.flex.flex-col.gap-3 div.grid.\\@3xl\\/song-page\\:grid-cols-2.\\@5xl\\/song-page\\:grid-cols-3",
     ],
     "youtube.com": [
       "a.ytp-suggestion-set",
