@@ -5,16 +5,16 @@
 Here is my personal filters list to avoid distractions:
 
 ```
-! 2022-01-27 https://www.youtube.com - disable video suggestions
-www.youtube.com##ytd-watch-next-secondary-results-renderer
-www.youtube.com##.grid-disabled.ytd-browse.style-scope
-www.youtube.com##a.ytp-suggestion-set
-
 ! 2021-07-26 https://stackoverflow.com - disable hot network questions
 stackoverflow.com###hot-network-questions
 
 ! 2026-12-23 https://suno.com - disable similar songs suggestions
 suno.com##section.flex.flex-col.gap-3 div.grid.\@3xl\/song-page\:grid-cols-2.\@5xl\/song-page\:grid-cols-3
+
+! 2022-01-27 https://www.youtube.com - disable video suggestions
+www.youtube.com##.grid-disabled.ytd-browse.style-scope
+www.youtube.com##a.ytp-suggestion-set
+www.youtube.com##ytd-watch-next-secondary-results-renderer
 ```
 
 If you use the standard (non-Lite) _uBlock Origin_ browser extension, these rules should be put in the _uBlock Dashboard_ &rarr; **My filters** section:
